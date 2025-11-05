@@ -1,0 +1,13 @@
+nav{
+    position: sticky;
+    background-color:black;
+    color: aliceblue;
+    top:0px;
+    height:40px;
+}
+ul li{
+    display: inline;
+}
+a{
+    color: aliceblue;
+}

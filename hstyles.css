@@ -1,0 +1,16 @@
+li{
+    display: inline;
+    
+}
+.clr{
+    font-size:xx-large;
+    font-style:bold;
+    margin-left: 50px;
+    color:black
+}
+.but{
+    font-size: larger;
+    font-style: bold;
+    margin-left: 10px;
+
+}

@@ -1,0 +1,33 @@
+.up{
+    margin-left: 13cm;
+    bottom: 6.75cm;
+    background-size:cover;
+    border-width: 105cm;
+    position: absolute;
+    font-family: 'Times New Roman', Times, serif;
+}
+#bu1{
+    margin-bottom: 10px;
+    position: absolute;
+    left: 500px;
+    align-items: center;
+    border-style: dotted;
+    height: 30px;
+    width: 170px;
+    font-size: x-large;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+li{
+    display: inline;
+}
+.clr{
+    font-size:xx-large;
+    font-style:bold;
+    margin-left: 50px;
+    color:black
+}
+.but{
+    font-size: larger;
+    font-style: bold;
+    margin-left: 10px;
+}
